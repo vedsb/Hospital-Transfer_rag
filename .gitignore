@@ -1,0 +1,33 @@
+# === SECRETS — never commit ===
+.env
+
+# === Data files (too large for GitHub) ===
+data/
+chroma_db/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# === Test/scratch files ===
+test_rag.py
+test_answer*.txt
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
